@@ -1,0 +1,6 @@
+# Never commit credentials or machine-specific state
+auth.json
+trust.json
+models-store.json
+sessions/
+npm/
