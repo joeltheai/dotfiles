@@ -1,6 +1,7 @@
 # Never commit credentials or machine-specific state
 auth.json
 trust.json
+settings.json
 models-store.json
 sessions/
 npm/
