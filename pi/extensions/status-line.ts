@@ -5,7 +5,7 @@
  * and the same metrics — nothing added — but color-codes values so they read
  * differently from labels:
  *
- *   line 1: ~/dotfiles · main · (opencode-go) deepseek-v4-flash · high
+ *   line 1: ~/dotfiles · main · opencode-go/deepseek-v4-flash · high
  *   line 2:                                 ↑1.2k ↓3.4k R2k W1k CH87% $0.023 42%/128k
  *
  * Color scheme (same metrics as the default footer):
@@ -131,7 +131,7 @@ export default function (pi: ExtensionAPI) {
             ? t.fg("accent", t.bold(state.modelId))
             : t.fg("dim", "no-model");
           if (footerData.getAvailableProviderCount() > 1 && state.modelProvider) {
-            leftParts.push(`${t.fg("muted", `(${state.modelProvider})`)} ${modelPart}`);
+            leftParts.push(`${t.fg("muted", `${state.modelProvider}/`)}${modelPart}`);
           } else {
             leftParts.push(modelPart);
           }
