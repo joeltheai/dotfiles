@@ -3,6 +3,6 @@
   "theme": "dark",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4-flash",
-  "defaultThinkingLevel": "high",
-  "hideThinkingBlock": true
+  "defaultThinkingLevel": "max",
+  "hideThinkingBlock": false
 }
