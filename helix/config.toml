@@ -1,0 +1,24 @@
+
+theme = "my-flexoki"
+
+
+[editor]
+color-modes = true
+line-number = "relative"
+
+[editor.statusline]
+left = ["mode","spinner", "file-name", "file-modification-indicator"]
+center = []
+right = ["diagnostics", "selections", "position", "file-encoding", "file-type"]
+[editor.lsp]
+display-inlay-hints = true
+
+[keys.insert]
+k = { j = "normal_mode" }
+
+[keys.normal]
+"C-o" = ":config-open"
+"C-s" = ":w"
+"C-r" = ":rl"
+J = [ "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", ]
+K = [ "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", ]
