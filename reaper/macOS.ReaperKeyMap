@@ -1,0 +1,14 @@
+SCR 260 0 RSdbf64708ea8abea46b82a08cabc050148d65176c "Custom: BirdBird_Global Sampler.lua" "BirdBird ReaScript Testing/Global Sampler/BirdBird_Global Sampler.lua"
+SCR 4 0 RSa9f3fd4995f481be8bf2a9d2a0f341edc3806333 "Custom: Typing MIDI Keyboard.lua" "Typing MIDI Keyboard.lua"
+SCR 4 0 RS22d91d253f8d6937832520d7209864ec4d6f8b35 "Custom: Toggle Global Sampler Capture.lua" "Toggle Global Sampler Capture.lua"
+KEY 255 248 978 0		 # Main : Mousewheel : OVERRIDE DEFAULT : View: Scroll vertically reversed (MIDI CC relative/mousewheel)
+KEY 255 473 979 0		 # Main : Cmd+HorizWheel : View: Zoom horizontally reversed (MIDI CC relative/mousewheel)
+KEY 255 251 989 0		 # Main : Cmd+Opt+Mousewheel : OVERRIDE DEFAULT : View: Scroll vertically (MIDI CC relative/mousewheel)
+KEY 21 77 40214 0		 # Main : Opt+Shift+M : Insert new MIDI item...
+KEY 17 120 _RSdbf64708ea8abea46b82a08cabc050148d65176c 0		 # Main : Opt+F9 : Script: BirdBird_Global Sampler.lua
+KEY 17 75 _RSa9f3fd4995f481be8bf2a9d2a0f341edc3806333 0		 # Main : Opt+K : Script: Typing MIDI Keyboard.lua
+KEY 17 119 _RS22d91d253f8d6937832520d7209864ec4d6f8b35 0		 # Main : Opt+F8 : Script: Toggle Global Sampler Capture.lua
+KEY 17 75 1 102		 # glob hotkey : Opt+K :
+KEY 17 119 1 102		 # glob hotkey : Opt+F8 :
+KEY 17 120 1 102		 # glob hotkey : Opt+F9 :
+KEY 21 77 1 102		 # glob hotkey : Opt+Shift+M :
